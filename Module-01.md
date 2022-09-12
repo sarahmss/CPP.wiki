@@ -46,16 +46,60 @@ std::cout <<  number_of_balls  << *balls_ptr << bals_ref ;
   <summary> Filestreams </summary>
 There are some streams - such as `cout` and `cin` - to interact with files. They are `std::ifstream` which means input file stream and `std::ofstream` which means output file stream.
 
+1. `myfile.open();` Parameters: (name_of_file, open_mood); if file doesn't exists it will be created
+2. `myfile.is_open();` check is it is a valid file
+3. use `<<` to write in it
+4. `ios::out` overwrites file 
+5. `ios::app` append file
+6. `ios::in` read file
+
+<details>
+  <summary> Write </summary>
+
 ```cpp
-std::ifstream   ifs("numbers);
+# include <fstream>
+{
+    std::ifstream   myFile;
 
-.
-.
-.
-
-ifs.close();
-
+    myFile.open("test.txt", ios::out); // write  
+    if (myFile.is_open())
+    {
+        myFile << "text\n";
+        myFile.close();
+    }
+    myFile.open("test.txt", ios::app); // append  
+    if (myFile.is_open())
+    {
+        myFile << "text\n";
+        myFile.close();
+    }
+}
 ```
+
+</details>
+
+<details>
+  <summary> Read </summary>
+
+```cpp
+# include <fstream>
+{
+    std::ifstream   myFile;
+
+    myFile.open("test.txt", ios::in); // read  
+    if (myFile.is_open())
+    {
+       std::string line;
+       while (getline(myFile, line))
+       {
+            std::cout << line << std::endl;
+       }
+    }
+}
+```
+
+</details>
+
 </details>
 
 ***
