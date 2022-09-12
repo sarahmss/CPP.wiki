@@ -59,7 +59,7 @@ There are some streams - such as `cout` and `cin` - to interact with files. They
 ```cpp
 # include <fstream>
 {
-    std::ifstream   myFile;
+    std::fstream   myFile;
 
     myFile.open("test.txt", ios::out); // write  
     if (myFile.is_open())
@@ -84,7 +84,7 @@ There are some streams - such as `cout` and `cin` - to interact with files. They
 ```cpp
 # include <fstream>
 {
-    std::ifstream   myFile;
+    std::fstream   myFile;
 
     myFile.open("test.txt", ios::in); // read  
     if (myFile.is_open())
