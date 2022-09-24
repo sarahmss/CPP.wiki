@@ -107,6 +107,7 @@ There are some streams - such as `cout` and `cin` - to interact with files. They
 ## 00.
  The aim of this exercise is to determine in what case it’s better to allocate the zombies on the stack or heap.
 
+
 ***
 
 ## 01. 
