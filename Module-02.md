@@ -11,8 +11,18 @@ created object by copying the members of an already existing object.
 <details>
   <summary> 1. Ad hoc polymorphism </summary>
 
+Allow you to define many functions having the same name with different parameters per overload
 ```cpp
-
+class Sample
+{
+   Sample(void);
+   ~Sample(void);
+   
+   void bar( char const c ) const;
+   void bar( int const n ) const;
+   void bar( float const z ) const;
+   void bar( Sample const & i ) const;
+}
 ```
 </details>
 
