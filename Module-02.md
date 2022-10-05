@@ -80,9 +80,9 @@ Composed by:
 class Sample
 {
    public:
-      Sample( void );
-      Sample( int const n );
-      Sample( Sample const & src );
+      Sample( void ); // default
+      Sample( int const n ); // parametric
+      Sample( Sample const & src ); // copy
       ~Sample( void );
    private:
       int  _foo;
