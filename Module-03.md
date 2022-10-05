@@ -68,6 +68,11 @@ class Pony : public Animal
       void Run(int distance);
       void doMagic(std::string const & target);
 }
+````
+
+* private: means that this attribute or function is accessible only for the class 
+* protected: means that this attribute or function is accessible for the class and for its derived objects
+* public: accessible for everywhere
 
 <details>
   <summary> ex00 </summary>
