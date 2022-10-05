@@ -38,6 +38,20 @@ created object by copying the members of an already existing object.
 
 
 <details>
+  <summary> ex02 </summary>
+
+| Cause               | Operators                 |    Behavior   |
+| ------------------- | ------------------------- | ------------- |
+| Relational           |    `>` `<`  `==` `<=` `>=`| Compare lhs (hidden paramater indicated by ->this) with rhs|
+| Assignment          |  `=` `+=` `*=` `/=` `-= ` `%=` | replaces the contents of existing objects after executing an action ex: lhs = (lhs + rhs) |
+| Binary Arithmetic | `+` `-` `*` `/` `%` |  |
+| Unary Arithmetic | `+` `--` `++` `-` |  |
+
+[Overloading unary operator](https://www.geeksforgeeks.org/types-of-operator-overloading-in-c/#:~:text=Overloading%20Unary%20Operator%3A%20Let%20us,operating%20on%20a%20single%20operand.)
+
+</details>
+
+<details>
   <summary> 1. Ad hoc polymorphism </summary>
 
 Allow you to define many functions having the same name with different parameters per overload
