@@ -1,3 +1,16 @@
+
+<details>
+  <summary> ex00 </summary>
+First of all, we need to understand fixed point numbers.  it is a representation with a specific number of bits reserved for the integer part and (a non-necessary equal) for the fractional part.
+
+> For example, if your fixed point format was in decimal `IIIII.FFFFF` then the largest number you could represent would be `99999.99999` and the smallest non-zero number would be `00000.00001`
+
+ Every bit of code that processes such a number has to have built-in knowledge of where the decimal point is
+
+![image](https://user-images.githubusercontent.com/62228465/193960988-379e7e1b-a1c3-49f5-8bd8-9967aaa287a2.png)
+
+A fixed point number just means that there are a fixed number of digits after the decimal point. A floating point number allows for a varying number of digits after the decimal point. The decimal part is stored in a fixed amount of bits, or the number is multiplied by how many digits of decimal precision is needed.
+
 * Copy constructor is used to initializing the members of a newly
 created object by copying the members of an already existing object.
 
@@ -6,6 +19,12 @@ created object by copying the members of an already existing object.
 * If a new object has to be created before the copying can occur, the copy constructor is used (note: this includes passing or returning objects by value).
 
 * If a new object does not have to be created before the copying can occur, the assignment operator is used.
+</details>
+
+<details>
+  <summary> ex01 </summary>
+
+</details>
 
 
 <details>
