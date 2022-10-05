@@ -57,6 +57,13 @@ class Sample
 
 <details>
   <summary> 2. operator_overload </summary>
+* Redefine the behavior of some operators to use in our class.
+*  Here you are required to tell the compiler how the operators should be executed for the datatype you create.
+* In a binary operator, we have two sides
+* a) rhs expanding to “right-hand side”, similarly indicating that it is on the right of the = operator.
+* b) lhs "left-hand side" it is an implicit pointer called with this
+
+
 
 ```cpp
 
