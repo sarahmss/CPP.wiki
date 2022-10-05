@@ -24,6 +24,16 @@ created object by copying the members of an already existing object.
 <details>
   <summary> ex01 </summary>
 
+
+[Simple Fixed-Point Conversion in C](https://embeddedartistry.com/blog/2018/07/12/simple-fixed-point-conversion-in-c/)
+
+1.  `Fixed(const int int_num)`: as long as a fixed-point number is represented like `IIIIIII.FFFFFFF` <br>
+		we shift left the int number <br>
+			ex: 5	==	0000000000000101 <br>
+			5 << 8	==	0000010100000000 <br>
+2. `Fixed(const float float_num)`:
+
+
 </details>
 
 
