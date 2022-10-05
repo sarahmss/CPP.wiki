@@ -66,7 +66,29 @@ class Sample
 <details>
   <summary> 3. canonical form </summary>
 
+it is like a norm and it is a good practice to use it.
+
+Composed by:
+
+1. Default constructors
+2. Copy constructor    ---> Creates a new instance
+3. Destructors
+4. Equal constructor  ---> Update current instance
+
 ```cpp
+
+class Sample
+{
+   public:
+      Sample( void );
+      Sample( int const n );
+      Sample( Sample const & src );
+      ~Sample( void );
+   private:
+      int  _foo;
+};
+
+std::ostream & operator<<(std::ostream & o, Sample const & i);
 
 ```
 </details>
