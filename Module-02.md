@@ -11,6 +11,10 @@ First of all, we need to understand fixed point numbers.  it is a representation
 
 A fixed point number just means that there are a fixed number of digits after the decimal point. A floating point number allows for a varying number of digits after the decimal point. The decimal part is stored in a fixed amount of bits, or the number is multiplied by how many digits of decimal precision is needed.
 
+* Fixed point is a simple yet very powerful way to represent fractional numbers in computer.
+* fixed point arithmetic is orders of magnitude faster than floating point arithmetic
+*  it lacks the range and precision that floating point number representation offers
+
 * Copy constructor is used to initializing the members of a newly
 created object by copying the members of an already existing object.
 
