@@ -8,7 +8,14 @@ The capability of a class to derive characteristics and behaviors from another c
 * access-specifier: `private ` `public` `protected`
 >  When a base class is privately inherited by the derived class, public members of the base class become the private members of the derived class and therefore, the public members of the base class can only be accessed by the member functions of the derived class. 
  
+* private: means that this attribute or function is accessible only for the class 
+* protected: means that this attribute or function is accessible for the class and for its derived objects
+* public: accessible for everywhere
+
 ![image](https://user-images.githubusercontent.com/62228465/194732320-d9b838fb-b8d0-4dc6-b22d-3176741be36c.png)
+
+<details>
+  <summary> without inheritance </summary>
 
 ````cpp
 class Cat 
@@ -39,8 +46,12 @@ class Pony
       void doMagic(std::string const & target);
 }
 ````
+</details>
 
 Two different classes with the same behavior `void Run(int distance);` are inheriting characteristics of a possible Animal class that can be written such as:
+
+<details>
+  <summary> with inheritance </summary>
 
 ````cpp
 
@@ -79,10 +90,7 @@ class Pony : public Animal
       void doMagic(std::string const & target);
 }
 ````
-
-* private: means that this attribute or function is accessible only for the class 
-* protected: means that this attribute or function is accessible for the class and for its derived objects
-* public: accessible for everywhere
+</details>
 
 <details>
   <summary> ex03 </summary>
@@ -97,7 +105,7 @@ class Pony : public Animal
 
 a) Scope resolution operator: we can manually specify the path from which data member a will be accessed
 
-b) Virtual base class: ensure that the correct function is called for an object
+b) Virtual base class: ensure that the correct function is called for an object. Allow us to overrite methods in subclass
 </details>
 
 
