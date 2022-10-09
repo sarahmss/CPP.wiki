@@ -1,3 +1,6 @@
+
+***
+
 ### Inheritance 
 
 The capability of a class to derive characteristics and behaviors from another class is called inheritance.
@@ -92,6 +95,9 @@ class Pony : public Animal
 ````
 </details>
 
+
+***
+
 <details>
   <summary> ex03 </summary>
 
@@ -105,7 +111,11 @@ class Pony : public Animal
 
 a) Scope resolution operator: we can manually specify the path from which data member a will be accessed
 
-b) Virtual base class: ensure that the correct function is called for an object. Allow us to overrite methods in subclass
+b) Virtual base class: ensure that the correct function is called for an object. Allow us to override methods in subclass. It works witha vtable, which choose the correct function to overriten ones.
+
+![image](https://user-images.githubusercontent.com/62228465/194732988-80e479ff-391f-4c0a-8268-33fe68cae689.png)
+
+
 </details>
 
 
