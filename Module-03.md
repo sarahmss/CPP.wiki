@@ -1,5 +1,15 @@
 ### Inheritance 
+
+The capability of a class to derive characteristics and behaviors from another class is called inheritance.
+
+* new class created: `derived class` `child class` `sub class `
+* existing class: `base class` `parent class` `super class`
+* in inheritance the derived class inherits all the properties of the based class and can add new features to its own
+* access-specifier: `private ` `public` `protected`
+>  When a base class is privately inherited by the derived class, public members of the base class become the private members of the derived class and therefore, the public members of the base class can only be accessed by the member functions of the derived class. 
  
+![image](https://user-images.githubusercontent.com/62228465/194732320-d9b838fb-b8d0-4dc6-b22d-3176741be36c.png)
+
 ````cpp
 class Cat 
 {
@@ -75,5 +85,17 @@ class Pony : public Animal
 * public: accessible for everywhere
 
 <details>
-  <summary> ex00 </summary>
+  <summary> ex03 </summary>
+
+|           Type          |                                                      scheme                                                     |                        definition                        |
+|:-----------------------:|:---------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------:|
+|    Single Inheritance   | ![image](https://user-images.githubusercontent.com/62228465/194732634-ebaf75bf-c8d2-4107-90f7-46779a6b0322.png) |     one subclass is inherited by one base class only.    |
+| Multilevel Inheritance: | ![image](https://user-images.githubusercontent.com/62228465/194732552-e28e0415-2293-40d7-843b-2cc532e8a0af.png) |  a derived class is created from another derived class.  |
+|  Multiple Inheritances  | ![image](https://user-images.githubusercontent.com/62228465/194732571-8f76f0e3-33d7-402a-9b81-a2b01349ba16.png) | one subclass is inherited from more than one base class. |
+
 </details>
+
+
+***
+### Refs
+[Inheritance](https://www.geeksforgeeks.org/inheritance-in-c/#:~:text=Inheritance%20is%20a%20feature%20or,%E2%80%9D%20or%20%E2%80%9Cparent%20class%E2%80%9D.)
