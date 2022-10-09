@@ -93,9 +93,16 @@ class Pony : public Animal
 | Multilevel Inheritance: | ![image](https://user-images.githubusercontent.com/62228465/194732552-e28e0415-2293-40d7-843b-2cc532e8a0af.png) |  a derived class is created from another derived class.  |
 |  Multiple Inheritances  | ![image](https://user-images.githubusercontent.com/62228465/194732571-8f76f0e3-33d7-402a-9b81-a2b01349ba16.png) | one subclass is inherited from more than one base class. |
 
+1. **Multipath inheritance**: two base classes and these two base classes have one common base class is called multipath inheritance. Ambiguity can arise in this type of inheritance. Avoiding ambiguity using 
+
+a) Scope resolution operator: we can manually specify the path from which data member a will be accessed
+
+b) Virtual base class: ensure that the correct function is called for an object
 </details>
 
 
 ***
 ### Refs
 [Inheritance](https://www.geeksforgeeks.org/inheritance-in-c/#:~:text=Inheritance%20is%20a%20feature%20or,%E2%80%9D%20or%20%E2%80%9Cparent%20class%E2%80%9D.)
+
+[Virtual Functions](https://www.geeksforgeeks.org/virtual-function-cpp/)
