@@ -24,6 +24,7 @@ In this case, anyone trying to access class private properties must go through e
 ![image](https://user-images.githubusercontent.com/62228465/186059760-5f01535b-1748-47a7-99e8-6ccd3c709c2c.png)
 
 </center></p>
+
 ***
 
 ### Abstraction
