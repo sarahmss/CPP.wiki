@@ -58,4 +58,5 @@ int main()
 * A pure virtual function is declared by assigning 0 in the declaration ` virtual void MakeSound() = 0;`
 * A class is abstract if it has at least one pure virtual function. 
 
-In synthesis, we declare in the parent class that the function exists but the behavior will be seted in each child class.
+In synthesis, we declare in the parent class that the function exists but the behavior will be seted in each child class. 
+> For example, let Shape be a base class. We cannot provide implementation of function draw() in Shape, but we know every derived class must have implementation of draw()
