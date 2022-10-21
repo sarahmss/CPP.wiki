@@ -22,6 +22,11 @@ int main()
 
 ### Exceptions
 a new way of handling errors, reporting `through` messages.
+Exceptions are runtime anomalies or abnormal conditions that a program encounter during its execution.
+
+1. `try`: represents a block of code that can throw an exception
+2. `catch`: is executed when a particular exception is thrown
+3. `throw`: used to throw an exception or to list the exceptions that a function throw but doesn't handle 
 
 ```cpp
 
