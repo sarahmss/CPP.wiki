@@ -1,12 +1,68 @@
 # Type casting
 
-Casting is temporarily or permanently changing the interpretation of an object by the compiler.
+Casting is temporarily or permanently changing the **interpretation** of an object by the compiler.
 
-> A Cast operator is an unary operator which forces one data type to be converted into another data type.
+> A Cast operator is a unary operator which forces one data type to be converted into another data type.
 
-|    static_cast<>   |                                                                                                               * compile time cast (simplest type) <br> * manage implicit or explicit conversion <br> * it just works with public inheritance                                                                                                               | ```cpp float f = 3.5; int b = static_cast<int>(f); ```                                                                                                                                                          | ```cpp Derived d1; Base *b1 = (Base *)(&d1); Base *b2 = static_cast<Base *>(&d1) ```   |
-|:------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
-| reinterpret_cast<> |                                                                   * Used to convert a pointer of some data type into a pointer of another data type  <br> *Doesn't check if the address of pointer type or the data pointed  are the same <br> * used when we're working with bits <br>                                                                   | ```cpp class s;  int *p = reinterpret_cast<int*>(&s) char *ch = reinterpret_cast<char*>(p)   ```                                                                                                                | ```cpp int *p =new int(65); char *ch = reinterpret_cast<char *>(p); ```                |
-|   dynamic_cast<>   |                                                                           *used to safe downcasting at run time<br> * to work with it, there must be one virtual function in the base class <br> * works only polymorphic base since it uses this info to decide safe downcasting                                                                          |                                                                                                                                                                                                                 |                                                                                        |
-|    const_cast<>    | * cast away rhe constness of varaibles <br> * change non-const class members inside a const member function<br> * Pass const data to a function that doesn't receive const <br> * Has an undefined behavior when trying to change a value that is initially declared as const * safer than simple type casting<br> *used to cast away volatile attribute | ```cpp class example_class {    private:         int roll;    public:       student(int r):roll(r){}       void changing_const() const       {           (const_cast<student *>(this))->roll = 5;       } } ``` | ```cpp const int *ptr1 = &something; int *ptr1 = const_cast<int *>ptr1 func(ptr1); ``` |
+### 1. Static_cast   
+* compile time cast (simplest type) <br> 
+* manage implicit or explicit conversion <br> 
+* it just works with public inheritance <br>
+
+```cpp
+    float f = 3.5;
+    int b = static_cast<int>(f);
+```
+
+```cpp
+ Derived d1;
+ Base *b1 = (Base *)(&d1);
+ Base *b2 = static_cast<Base *>(&d1) 
+``` 
+  
+### 2. Reinterpret_cast
+                                                            
+* Used to convert a pointer of some data type into a pointer of another data type <br>
+* Doesn't check if the address of pointer type or the data pointed  are the same <br> 
+* used when we're working with bits <br>
+
+```cpp
+   class s;  
+   int *p = reinterpret_cast<int*>(&s) 
+   char *ch = reinterpret_cast<char*>(p)
+```
+
+```cpp 
+   int *p = new int(65);
+   char *ch = reinterpret_cast<char *>(p);
+```
+                
+### 3. dynamic_cast<>   
+* used to safe downcasting at run time<br>
+* to work with it, there must be one virtual function in the base class <br> 
+* works only polymorphic base since it uses this info to decide safe downcasting <br>
+
+### 4. const_cast     
+* cast away rhe constness of varaibles <br> 
+* change non-const class members inside a const member function<br> 
+* Pass const data to a function that doesn't receive const <br> 
+* Has an undefined behavior when trying to change a value that is initially declared as const 
+* safer than simple type casting<br> 
+* used to cast away volatile attribute 
+
+```cpp
+class example_class {
+    private:
+         int roll;
+    public:
+       student(int r):roll(r){}
+       void changing_const() const
+       {           
+           (const_cast<student *>(this))->roll = 5;
+       } } 
+```
+ ```cpp
+ const int *ptr1 = &something;
+ int *ptr1 = const_cast<int *>ptr1 func(ptr1); 
+```
 
