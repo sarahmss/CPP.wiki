@@ -4,6 +4,11 @@ Casting is temporarily or permanently changing the **interpretation** of an obje
 
 > A Cast operator is a unary operator which forces one data type to be converted into another data type.
 
+It must be done using the following syntax:
+
+` dest_type lhs = cast_type<dest_type> (rhs);`
+Where lhs and rhs refer to left and right hand source, and the types of casting can be:
+
 ### 1. Static_cast   
 * compile time cast (simplest type) <br> 
 * manage implicit or explicit conversion <br> 
@@ -66,3 +71,7 @@ class example_class {
  int *ptr1 = const_cast<int *>ptr1 func(ptr1); 
 ```
 
+***
+1. Upcasting(safe): Derived ---> Base
+2. Downcasting(unsafe): Base ---> Derived [use dynamic cast]
+3. 
