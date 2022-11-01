@@ -1,5 +1,6 @@
 # Type casting
 
+[Type casting](https://cplusplus.com/doc/oldtutorial/typecasting/)
 Casting is temporarily or permanently changing the **interpretation** of an object by the compiler.
 
 > A Cast operator is a unary operator which forces one data type to be converted into another data type.
