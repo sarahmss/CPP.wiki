@@ -73,6 +73,10 @@ class example_class {
 ```
 
 ***
-1. Upcasting(safe): Derived ---> Base
-2. Downcasting(unsafe): Base ---> Derived [use dynamic cast]
-3. 
+* ex00: static cast
+
+* ex01: reintrerpretet cast
+
+> "an unsigned integer type with the property that any valid pointer to void can be converted to this type, then converted back to pointer to void, and the result will compare equal to the original pointer".
+
+*ex02
