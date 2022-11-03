@@ -1,5 +1,16 @@
 # Type casting
 
+quando há a intenção de converter tipos distinto a gente precisa usar o casting. é algo que a gente ja conhece do c. e o que o casting do c faz implicitamente é testar alguns dos castings explicitos que a gente vai ver durante essa lista de cpp. mas se ja o c ja faz isso implicitamente, pq usar diferente tipos de type casting? basicamente o c-styile-cast n tenta usar o dynamic cast que é muito importante quandoa  gente ta tratando de plimorfismos entre as classes. 
+
+C-style-cast
+> can be extremely dangerous because of the ability to devolve into a reinterpret_cast, and the latter should be preferred when explicit casting is needed, unless you are sure static_cast will succeed or reinterpret_cast will fail. Even then, consider the longer, more explicit option.
+
+static_cast -> ordinary type conversions -> perform explicit type conversions for standard data types that would otherwise happen automatically or implicitly -> allows a pointer to one object to be cast to an absolutely unrelated type without any complaint
+
+reinterpret_cast -> low level reinterpreting of bit patterns->It is used to convert a pointer of some data type into a pointer of another data type, even if the data types before and after conversion are different. ->It does not check if the pointer type and data pointed by the pointer is same or not.
+
+dynamic_cast -> pointer/references within an inheritance hierarchy -> uses runtime information to figure out if cast is valid (very expensive) -> can failed in runtime, so we need to build and architecture that detects the case where the dynamic cast will failed and handle it properly.-> don't know what the dynamic type of the object is. It returns a null pointer if the object referred to doesn't contain the type casted to as a base class (when you cast to a reference, a bad_cast exception is thrown in that case).
+
 [Type casting](https://cplusplus.com/doc/oldtutorial/typecasting/)
 Casting is temporarily or permanently changing the **interpretation** of an object by the compiler.
 
