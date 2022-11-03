@@ -1,7 +1,5 @@
 # Type casting
 
-quando há a intenção de converter tipos distinto a gente precisa usar o casting. é algo que a gente ja conhece do c. e o que o casting do c faz implicitamente é testar alguns dos castings explicitos que a gente vai ver durante essa lista de cpp. mas se ja o c ja faz isso implicitamente, pq usar diferente tipos de type casting? basicamente o c-styile-cast n tenta usar o dynamic cast que é muito importante quandoa  gente ta tratando de plimorfismos entre as classes. 
-
 C-style-cast
 > can be extremely dangerous because of the ability to devolve into a reinterpret_cast, and the latter should be preferred when explicit casting is needed, unless you are sure static_cast will succeed or reinterpret_cast will fail. Even then, consider the longer, more explicit option.
 
