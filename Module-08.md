@@ -6,43 +6,62 @@
 The STL's flexibility, however, has a price, chief of which is that it is not self-explanatory. Therefore, the subject of the STL fills several chapters in this book.
 
 * It has 4 components.
-### 1. Algorithms: 
+
+### 1. Containers:
+* store objects and data.
+```cpp
+template <typename T, typename Container = <T>>
+```
+
+1. Vector:   
+     a) serial container type which supports iterators of random access. <br>
+     b) They can be instantiated as primitive types -int, float, char- or with user-defined types (classes).<br>
+     c) To remain contiguous in memory it moves the entire block place to place:<br>
+![image](https://user-images.githubusercontent.com/62228465/199979281-cd6f21fb-c463-4e40-964c-bd3e9df7c9d0.png)
+
+2. Lists:
+
+3. Deque:
+     a) linked lists of arrays <br>
+     b) it is not as fast as a vector <br>
+     c) local blocks of memory allow insertion without relocating all memory <br>
+     d) indexing an element in a deque is twice more cost then in a standard vector.
+![image](https://user-images.githubusercontent.com/62228465/199988967-c076b5be-22c2-4b5b-9999-e6a56caa2c0b.png)
+
+
+4. Sets:
+
+5. Map:
+
+
+### 2. Algorithms: 
+* manipulating data in containers
 * Defines a collection of functions designed to be used on a range of elements.
 
-### 2. Containers:
-* store objects and data.
-1. Vector:   
-     a) serial container type which supports iterators of random access.
-     b) They can be instantiated as primitive types -int, float, char- or with user-defined types (classes).
 
 ### 3. Functions:
 * In classes where the function call operator has been overloaded, we call its instances of "function objects" or "functors".
 
 ### 4. Iterators: 
+* Access data in containers
 * equivalent to pointers, used for working upon a sequence of values.
 *  store specific types of information which means that they must be implemented with the same type of target container.
-* Containers offer the `begin()` and `end()` methods to allow the use of iterators. 
-```cpp
-	std::list<int>						lst1; // list containing ints
-	std::map<std::string, IOperation *>	map1; // cpp hash table
-	std::vector<int>					v1;
-	std::vector<int>					v2(42, 100);
-	
-	lst1.push_back(1); // 1->17->42
-	lst1.push_back(17);
-	lst1.push_back(42);
-
-	map1["opA"] = new OperationA;
-	map1["opb"] = new OperationB;
-
-	std::list<int>::const_iterator		it; // iterator is the stl equivalent to pointers 
-	std::list<int>::const_iterator		ite = lst.end(); //pointer to the last member of the list 
-	for (it = lst1.begin(); it != ite; ++it)
-	{
-		std::cout << *it << std::endl;
-	}
-	return 0;
-```
+* Containers offer the `begin()`, `end()`, `rbegin()` and `rend()` methods to allow the use of iterators. 
 
 
- 
+
+***
+
+1. ex00: `template <typename T> easyfind(T &container, int toFind)` find the first occurrence of the second parameter in the first parameter. no occurrence -> throw an exception.
+
+2. ex01: 
+
+
+
+***
+
+ ### Refs
+
+* [Back to Basics c++ containers](https://www.youtube.com/watch?v=6OoSgY6NVVk&t=1346s&ab_channel=javidx9)
+
+* [std::find](https://en.cppreference.com/w/cpp/algorithm/find)
