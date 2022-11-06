@@ -57,6 +57,8 @@ template <typename T, typename Container = <T>>
 2. ex01: 
 
 
+3. ex02:
+
 
 ***
 
