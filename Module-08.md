@@ -1,4 +1,5 @@
 ## STL (standard template library)
+
 * It is a set of c++template classes to provide common programming data structures - lists, stacks, arrays, maps...- and functions.
 * Strongly based on templates usage
 * simplify data structure management
@@ -8,6 +9,10 @@ The STL's flexibility, however, has a price, chief of which is that it is not se
 * It has 4 components.
 
 ### 1. Containers:
+
+![image](https://user-images.githubusercontent.com/62228465/200206871-b5f61296-00a9-47b6-8ea1-6e3d976def2e.png)
+
+
 * store objects and data.
 ```cpp
 template <typename T, typename Container = <T>>
@@ -58,7 +63,23 @@ template <typename T, typename Container = <T>>
 
 
 3. ex02:
+Stack it is a container derived from deque and defined: 
 
+```cpp
+
+Defined in header <stack>
+template<
+    class T,  //type of the stored elements
+    class Container = std::deque<T> // type of underlying container used to store elements
+> class stack;
+
+```
+> The std::stack class is a container adaptor that gives the programmer the functionality of a stack - specifically, a LIFO (last-in, first-out) data structure.
+The class template acts as a wrapper to the underlying container - only a specific set of functions is provided. The stack pushes and pops the element from the back of the underlying container, known as the top of the stack.
+
+* Container c (protected member object): the underlying container
+            
+* why do you want an iterable stack and not, say, a straight deque?
 
 ***
 
@@ -67,3 +88,5 @@ template <typename T, typename Container = <T>>
 * [Back to Basics c++ containers](https://www.youtube.com/watch?v=6OoSgY6NVVk&t=1346s&ab_channel=javidx9)
 
 * [std::find](https://en.cppreference.com/w/cpp/algorithm/find)
+
+* [Containers](http://tinf2.vub.ac.be/~dvermeir/c++/stl-tutorial/tutorial_10.html)
