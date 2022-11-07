@@ -89,4 +89,4 @@ The class template acts as a wrapper to the underlying container - only a specif
 
 * [std::find](https://en.cppreference.com/w/cpp/algorithm/find)
 
-* [Containers](http://tinf2.vub.ac.be/~dvermeir/c++/stl-tutorial/tutorial_10.html)
+* [stl tutorial](http://tinf2.vub.ac.be/~dvermeir/c++/stl-tutorial/tutorial_9.html)
