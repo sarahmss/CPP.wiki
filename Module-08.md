@@ -25,16 +25,34 @@ template <typename T, typename Container = <T>>
 ![image](https://user-images.githubusercontent.com/62228465/199979281-cd6f21fb-c463-4e40-964c-bd3e9df7c9d0.png)
 
 2. Lists:
+* Lists are sequence containers that allow constant time insert and erase operations anywhere within the sequence, and iteration in both directions.
+* Doubly linked lists can store each of the elements they contain in different and unrelated storage locations
 
-3. Deque:
-     a) linked lists of arrays <br>
-     b) it is not as fast as a vector <br>
-     c) local blocks of memory allow insertion without relocating all memory <br>
-     d) indexing an element in a deque is twice more cost then in a standard vector.
+
+3. Deque: []
+     a) Double-ended queues are sequence containers with dynamic sizes that can be expanded or contracted on both ends (either its front or its back).
+     b) implemented in different ways, generally as some form of dynamic array
+     c) it is not as fast as a vector <br>
+     d) local blocks of memory allow insertion without relocating all memory <br>
+     e) indexing an element in a deque is twice more cost then in a standard vector.
+     f) [deques](https://cplusplus.com/deque) are not guaranteed to store all its elements in contiguous storage locations
+     g) While vectors use a single array that needs to be occasionally reallocated for growth, the elements of a deque can be scattered in different chunks of storage, 
 ![image](https://user-images.githubusercontent.com/62228465/199988967-c076b5be-22c2-4b5b-9999-e6a56caa2c0b.png)
 
 
 4. Sets:
+* associative container that contains a sorted set of unique objects of type Key
+* Sets are containers that store unique elements following a specific order.
+* The value of the elements in a set cannot be modified once in the container (the elements are always const), but they can be inserted or removed from the container.
+
+```cpp
+template<
+    class Key,
+    class Compare = [std::less](http://en.cppreference.com/w/cpp/utility/functional/less)<Key>,
+    class Allocator = [std::allocator](http://en.cppreference.com/w/cpp/memory/allocator)<Key>
+> class set;
+
+```
 
 5. Map:
 
